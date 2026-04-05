@@ -32,7 +32,7 @@ A clean, interactive finance dashboard built with React. Designed to help users 
 ### Transactions
 - Full transaction table with date, category, type, and amount
 - Search by description or category
-- Filter by category and type (income/expense)
+- Filter by category and type (income / expense)
 - Sort by date or amount
 - Admin-only: Add, edit, and delete transactions
 
@@ -49,24 +49,27 @@ A clean, interactive finance dashboard built with React. Designed to help users 
 - Switch roles using the dropdown in the navbar (no login required — frontend simulation)
 
 ### Dark Mode
-- Full dark/light mode toggle
+- Full dark / light mode toggle
 - Persists across all pages via Context
 
 ---
 
 ## Project Structure
+```
 src/
 ├── components/
-│   └── layout/         # Sidebar, Navbar, Layout wrapper
+│   └── layout/            # Sidebar, Navbar, Layout wrapper
 ├── context/
-│   └── AppContext.jsx  # Global state (transactions, role, theme, filters)
+│   └── AppContext.jsx      # Global state (transactions, role, theme, filters)
 ├── data/
-│   └── mockData.js     # Static mock transactions and category config
+│   └── mockData.js         # Static mock transactions and category config
 ├── pages/
-│   ├── Dashboard.jsx   # Overview page with charts
-│   ├── Transactions.jsx# Transaction table with filters
-│   └── Insights.jsx    # Spending insights and comparisons
-└── App.jsx             # Routes
+│   ├── Dashboard.jsx       # Overview page with charts
+│   ├── Transactions.jsx    # Transaction table with filters
+│   └── Insights.jsx        # Spending insights and comparisons
+└── App.jsx                 # Routes
+```
+
 ---
 
 ## Getting Started
@@ -95,7 +98,7 @@ Visit `http://localhost:5173` in your browser.
 ## Design Decisions
 
 - **Context API over Redux** — The app state is straightforward (transactions, filters, role, theme). Context API is sufficient and keeps the codebase lean without adding Redux boilerplate.
-- **Mock data** — All data is static and lives in `mockData.js`. No backend is required. The Admin role allows runtime additions/edits that persist for the session.
+- **Mock data** — All data is static and lives in `mockData.js`. No backend is required. The Admin role allows runtime additions and edits that persist for the session.
 - **Framer Motion** — Used for staggered card animations on page load and smooth modal transitions, adding polish without overcomplicating the code.
 - **Recharts** — Chosen for its React-native API and easy composability with custom tooltips and gradients.
 - **Responsive layout** — Sidebar collapses on mobile with a hamburger menu. All grids adapt from 1 to 3 columns.
